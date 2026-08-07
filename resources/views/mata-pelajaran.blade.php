@@ -21,36 +21,37 @@
             </h2>
             <div class="grid md:grid-cols-2 gap-3">
                 <div class="border border-slate-200 rounded p-4 flex items-start justify-between gap-4">
-                    <div><p class="text-sm font-medium text-slate-800">Dasar-Dasar Pemrograman</p><p class="text-xs text-slate-500 mt-1">Algoritma, flowchart, dan pengantar bahasa pemrograman.</p></div>
-                    <span class="shrink-0 text-xs bg-blue-100 text-blue-700 px-2 py-0.5 rounded">Kelas X</span>
+                    <div><p class="text-sm font-medium text-slate-800">Dasar-Dasar Pemrograman</p>
+                        </div>
+
                 </div>
                 <div class="border border-slate-200 rounded p-4 flex items-start justify-between gap-4">
                     <div><p class="text-sm font-medium text-slate-800">Sistem Komputer &amp; Jaringan Dasar</p><p class="text-xs text-slate-500 mt-1">Hardware, software, dan konfigurasi jaringan komputer.</p></div>
-                    <span class="shrink-0 text-xs bg-blue-100 text-blue-700 px-2 py-0.5 rounded">Kelas X</span>
+
                 </div>
                 <div class="border border-slate-200 rounded p-4 flex items-start justify-between gap-4">
                     <div><p class="text-sm font-medium text-slate-800">Pemrograman Web &amp; Perangkat Bergerak</p><p class="text-xs text-slate-500 mt-1">HTML, CSS, JavaScript, PHP, dan pengantar Android.</p></div>
-                    <span class="shrink-0 text-xs bg-indigo-100 text-indigo-700 px-2 py-0.5 rounded">Kelas XI</span>
+
                 </div>
                 <div class="border border-slate-200 rounded p-4 flex items-start justify-between gap-4">
                     <div><p class="text-sm font-medium text-slate-800">Basis Data</p><p class="text-xs text-slate-500 mt-1">MySQL, ERD, normalisasi, dan query SQL tingkat lanjut.</p></div>
-                    <span class="shrink-0 text-xs bg-indigo-100 text-indigo-700 px-2 py-0.5 rounded">Kelas XI</span>
+
                 </div>
                 <div class="border border-slate-200 rounded p-4 flex items-start justify-between gap-4">
                     <div><p class="text-sm font-medium text-slate-800">Pemrograman Berorientasi Objek</p><p class="text-xs text-slate-500 mt-1">Konsep OOP, Java/Python, desain pola, dan implementasi proyek.</p></div>
-                    <span class="shrink-0 text-xs bg-indigo-100 text-indigo-700 px-2 py-0.5 rounded">Kelas XI</span>
+
                 </div>
                 <div class="border border-slate-200 rounded p-4 flex items-start justify-between gap-4">
                     <div><p class="text-sm font-medium text-slate-800">Desain Grafis &amp; UI/UX</p><p class="text-xs text-slate-500 mt-1">Prinsip desain, Figma, Canva, dan pengembangan antarmuka aplikasi.</p></div>
-                    <span class="shrink-0 text-xs bg-indigo-100 text-indigo-700 px-2 py-0.5 rounded">Kelas XI</span>
+
                 </div>
                 <div class="border border-slate-200 rounded p-4 flex items-start justify-between gap-4">
                     <div><p class="text-sm font-medium text-slate-800">Rekayasa Perangkat Lunak</p><p class="text-xs text-slate-500 mt-1">SDLC, manajemen proyek perangkat lunak, dan dokumentasi teknis.</p></div>
-                    <span class="shrink-0 text-xs bg-violet-100 text-violet-700 px-2 py-0.5 rounded">Kelas XII</span>
+
                 </div>
                 <div class="border border-slate-200 rounded p-4 flex items-start justify-between gap-4">
-                    <div><p class="text-sm font-medium text-slate-800">Pengujian Perangkat Lunak</p><p class="text-xs text-slate-500 mt-1">Unit testing, debugging, dan validasi kualitas aplikasi.</p></div>
-                    <span class="shrink-0 text-xs bg-violet-100 text-violet-700 px-2 py-0.5 rounded">Kelas XII</span>
+                    <div><p class="text-sm font-medium text-slate-800">Pengujian Perangkat Lunak</p>
+                        <p class="text-xs text-slate-500 mt-1">Unit testing, debugging, dan validasi kualitas aplikasi.</p></div>
                 </div>
             </div>
         </div>

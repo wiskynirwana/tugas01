@@ -15,9 +15,6 @@
     <div class="max-w-5xl mx-auto px-4">
         <div class="flex items-center justify-between h-14">
             <a href="/" class="flex items-center gap-2.5">
-                <div class="w-8 h-8 rounded bg-blue-500 flex items-center justify-center shrink-0">
-                    <span class="text-white text-xs font-bold">RPL</span>
-                </div>
                 <div class="leading-tight">
                     <p class="text-white text-sm font-semibold leading-none">RPL</p>
                     <p class="text-blue-300 text-xs leading-none mt-0.5">SMKN 1 Subang</p>

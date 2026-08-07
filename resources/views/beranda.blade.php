@@ -34,7 +34,7 @@
             <div class="bg-slate-100 h-52 rounded flex items-center justify-center border border-slate-200">
                 <div class="text-center text-slate-400">
                     <i class="fas fa-image text-3xl mb-2 block text-slate-300"></i>
-                    <p class="text-xs">Foto Kegiatan Jurusan</p>
+                    <p class="text-xs"></p>
                 </div>
             </div>
         </div>
