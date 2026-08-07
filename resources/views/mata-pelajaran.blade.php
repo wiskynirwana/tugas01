@@ -26,32 +26,38 @@
 
                 </div>
                 <div class="border border-slate-200 rounded p-4 flex items-start justify-between gap-4">
-                    <div><p class="text-sm font-medium text-slate-800">Sistem Komputer &amp; Jaringan Dasar</p><p class="text-xs text-slate-500 mt-1">Hardware, software, dan konfigurasi jaringan komputer.</p></div>
+                    <div><p class="text-sm font-medium text-slate-800">Sistem Komputer &amp; Jaringan Dasar</p>
+                        <p class="text-xs text-slate-500 mt-1"></p></div>
 
                 </div>
                 <div class="border border-slate-200 rounded p-4 flex items-start justify-between gap-4">
-                    <div><p class="text-sm font-medium text-slate-800">Pemrograman Web &amp; Perangkat Bergerak</p><p class="text-xs text-slate-500 mt-1">HTML, CSS, JavaScript, PHP, dan pengantar Android.</p></div>
+                    <div><p class="text-sm font-medium text-slate-800">Pemrograman Web &amp; Perangkat Bergerak</p>
+                        <p class="text-xs text-slate-500 mt-1"></p></div>
 
                 </div>
                 <div class="border border-slate-200 rounded p-4 flex items-start justify-between gap-4">
-                    <div><p class="text-sm font-medium text-slate-800">Basis Data</p><p class="text-xs text-slate-500 mt-1">MySQL, ERD, normalisasi, dan query SQL tingkat lanjut.</p></div>
+                    <div><p class="text-sm font-medium text-slate-800">Basis Data</p>
+                        <p class="text-xs text-slate-500 mt-1"></p></div>
 
                 </div>
                 <div class="border border-slate-200 rounded p-4 flex items-start justify-between gap-4">
-                    <div><p class="text-sm font-medium text-slate-800">Pemrograman Berorientasi Objek</p><p class="text-xs text-slate-500 mt-1">Konsep OOP, Java/Python, desain pola, dan implementasi proyek.</p></div>
+                    <div><p class="text-sm font-medium text-slate-800">Pemrograman Berorientasi Objek</p>
+                        <p class="text-xs text-slate-500 mt-1"></p></div>
 
                 </div>
                 <div class="border border-slate-200 rounded p-4 flex items-start justify-between gap-4">
-                    <div><p class="text-sm font-medium text-slate-800">Desain Grafis &amp; UI/UX</p><p class="text-xs text-slate-500 mt-1">Prinsip desain, Figma, Canva, dan pengembangan antarmuka aplikasi.</p></div>
+                    <div><p class="text-sm font-medium text-slate-800">Desain Grafis &amp; UI/UX</p>
+                    <p class="text-xs text-slate-500 mt-1"></p></div>
 
                 </div>
                 <div class="border border-slate-200 rounded p-4 flex items-start justify-between gap-4">
-                    <div><p class="text-sm font-medium text-slate-800">Rekayasa Perangkat Lunak</p><p class="text-xs text-slate-500 mt-1">SDLC, manajemen proyek perangkat lunak, dan dokumentasi teknis.</p></div>
+                    <div><p class="text-sm font-medium text-slate-800">Rekayasa Perangkat Lunak</p>
+                        <p class="text-xs text-slate-500 mt-1"></p></div>
 
                 </div>
                 <div class="border border-slate-200 rounded p-4 flex items-start justify-between gap-4">
                     <div><p class="text-sm font-medium text-slate-800">Pengujian Perangkat Lunak</p>
-                        <p class="text-xs text-slate-500 mt-1">Unit testing, debugging, dan validasi kualitas aplikasi.</p></div>
+                        <p class="text-xs text-slate-500 mt-1"></p></div>
                 </div>
             </div>
         </div>
